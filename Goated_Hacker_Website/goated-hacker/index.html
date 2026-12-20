@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Goated Hacker is a practical beginner cybersecurity learning platform with four rooms and sixteen guided modules.">
+<title>Goated Hacker — Learn by investigating</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#home" aria-label="Goated Hacker home"><span class="brand-mark">GH<span>_</span></span><span class="brand-name">GOATED<span>HACKER</span></span></a>
+  <div class="side-label">YOUR TRAINING</div>
+  <button class="side-link active" data-view="home"><span class="side-icon">⌂</span> Overview</button>
+  <button class="side-link" data-view="rooms"><span class="side-icon">▦</span> All rooms <span class="side-count">04</span></button>
+  <button class="side-link" data-view="practice"><span class="side-icon">⌁</span> Practice arena</button>
+  <button class="side-link" data-view="glossary"><span class="side-icon">Aa</span> Glossary</button>
+  <div class="side-label room-label">ROOMS</div>
+  <nav id="roomNav" class="room-nav"></nav>
+  <div class="sidebar-bottom"><div class="mini-status"><span class="pulse"></span> TRAINING SYSTEM ONLINE</div><div class="side-version">GOATED HACKER <span>v1.0</span></div></div>
+</aside>
+<main class="main-area">
+<header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button><div class="crumbs"><span>GOATED HACKER</span><b>/</b><span id="breadcrumb">OVERVIEW</span></div><div class="top-actions"><label class="search-wrap"><span>⌕</span><input id="globalSearch" placeholder="Search modules, concepts..." autocomplete="off"><kbd>CTRL K</kbd></label><button class="avatar" title="Learner profile">GH</button></div></header>
+<div id="view" class="view" tabindex="-1"></div>
+<footer class="footer"><span>GOATED HACKER / LEARN BY INVESTIGATING</span><span>AUTHORIZED LABS ONLY <i>●</i></span></footer>
+</main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="content.js"></script><script src="app.js"></script>
+</body></html>
